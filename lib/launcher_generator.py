@@ -988,11 +988,7 @@ fn saf_services(_bridge: saf::Bridge, _state: Arc<SafState>, _inbox: SafInbox) -
     }
 }
 ''',
-        "poll": '''
-fn saf_poll(bridge: &saf::Bridge, state: &SafState, _inbox: &SafInbox) -> bool {
-    state.mirror.sync(bridge)
-}
-''',
+        "poll": RFD_SAF_POLL
     },
     # ---- Synchronous file-dialog apps: the app asks for a path and continues at once. ----
     "effectcraft": {
